@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donate Food | FoodShare</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/inner.css">
+</head>
+<body>
+<header class="site-header">
+<nav class="navbar container">
+<a href="index.html" class="brand"><span class="brand-mark">F</span><span>Food<span class="brand-light">Share</span></span></a>
+<button class="menu-toggle" id="menuToggle">☰</button>
+<div class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="available_food.html">Find Food</a><a class="active" href="donate.html">Donate Food</a><a href="my_donations.html">My Donations</a></div>
+<div class="nav-actions"><a href="login.html" class="login-link">Login</a></div>
+</nav>
+</header>
+
+<section class="page-hero"><div class="container"><div class="eyebrow">MAKE A DIFFERENCE</div><h1>Give good food<br><em>a new purpose.</em></h1><p>Share details about surplus food so that people and organisations can request it.</p></div></section>
+
+<section class="content-section">
+<div class="container">
+<form class="form-panel" id="donationForm">
+<h2>Food donation details</h2>
+<p class="muted-text">Please provide accurate information about your donation.</p>
+<div class="form-group"><label for="foodName">Food name</label><input id="foodName" type="text" placeholder="Example: Vegetable meal boxes" required maxlength="100"></div>
+<div class="form-group"><label for="category">Food category</label><select id="category" required><option value="">Select category</option><option>Cooked Meals</option><option>Fruits</option><option>Vegetables</option><option>Bakery</option><option>Packaged Food</option><option>Dairy Products</option><option>Other</option></select></div>
+<div class="form-group"><label for="quantity">Quantity</label><input id="quantity" type="text" placeholder="Example: 20 meal boxes" required maxlength="60"></div>
+<div class="form-group"><label for="location">Pickup location</label><input id="location" type="text" placeholder="Enter complete pickup location" required maxlength="180"></div>
+<div class="form-group"><label for="expiry">Best before / collection date</label><input id="expiry" type="date" required></div>
+<div class="form-group"><label for="description">Food details and storage information</label><textarea id="description" placeholder="Describe preparation time, packaging and storage details..." required maxlength="1000"></textarea></div>
+<div class="form-message" role="status" aria-live="polite"></div>
+<button type="submit" class="button button-primary">Submit Food Donation →</button>
+<p class="form-note">Your listing will be visible in the available food page in this browser demo.</p>
+</form>
+</div>
+</section>
+
+<footer class="site-footer"><div class="container footer-bottom"><span>© 2026 FoodShare.</span><a href="dashboard.html">Back to dashboard</a></div></footer>
+<script src="js/script.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
