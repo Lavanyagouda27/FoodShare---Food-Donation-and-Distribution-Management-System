@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Volunteer | FoodShare</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/inner.css">
+</head>
+<body>
+<header class="site-header">
+<nav class="navbar container">
+<a href="index.html" class="brand"><span class="brand-mark">F</span><span>Food<span class="brand-light">Share</span></span></a>
+<button class="menu-toggle" id="menuToggle">☰</button>
+<div class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="available_food.html">Find Food</a><a class="active" href="volunteer.html">Volunteer</a><a href="contact.html">Contact</a></div>
+<div class="nav-actions"><a href="register.html" class="button button-small button-light">Join FoodShare</a></div>
+</nav>
+</header>
+
+<section class="page-hero">
+<div class="container">
+<div class="eyebrow">GIVE YOUR TIME</div>
+<h1>Be the reason<br><em>someone smiles.</em></h1>
+<p>Volunteer to help coordinate food collection, transportation and community distribution.</p>
+</div>
+</section>
+
+<section class="content-section">
+<div class="container">
+<div class="section-heading">
+<div><div class="eyebrow">WAYS TO HELP</div><h2 class="content-title">Small efforts. Meaningful impact.</h2></div>
+</div>
+<div class="cards-grid" style="margin-bottom:45px">
+<article class="info-card"><div class="service-icon">♧</div><h3>Food collection</h3><p>Help collect listed donations from participating donors.</p></article>
+<article class="info-card"><div class="service-icon">➜</div><h3>Food delivery</h3><p>Support the movement of food to recipient organisations.</p></article>
+<article class="info-card"><div class="service-icon">♡</div><h3>Community support</h3><p>Help coordinate local activities and awareness initiatives.</p></article>
+</div>
+
+<form class="form-panel" id="volunteerForm">
+<h2>Volunteer registration</h2>
+<p class="muted-text">Complete your availability details.</p>
+<div class="form-group"><label for="phone">Contact number</label><input id="phone" type="tel" placeholder="Enter your phone number" required pattern="[0-9+() -]{7,20}"></div>
+<div class="form-group"><label for="availability">Availability</label><select id="availability" required><option value="">Choose availability</option><option>Weekdays</option><option>Weekends</option><option>Both weekdays and weekends</option><option>Flexible</option></select></div>
+<div class="form-message" role="status" aria-live="polite"></div>
+<button type="submit" class="button button-primary">Submit Volunteer Application →</button>
+<p class="form-note">You need to <a href="login.html">login</a> before submitting your application.</p>
+</form>
+</div>
+</section>
+
+<footer class="site-footer"><div class="container footer-bottom"><span>© 2026 FoodShare.</span><a href="index.html">Home</a></div></footer>
+<script src="js/script.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
