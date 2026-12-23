@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Request Food | FoodShare</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/inner.css">
+</head>
+<body>
+<header class="site-header">
+<nav class="navbar container">
+<a href="index.html" class="brand"><span class="brand-mark">F</span><span>Food<span class="brand-light">Share</span></span></a>
+<button class="menu-toggle" id="menuToggle">☰</button>
+<div class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="available_food.html">Find Food</a><a href="donate.html">Donate Food</a><a href="my_donations.html">My Donations</a></div>
+<div class="nav-actions"><a href="login.html" class="login-link">Login</a></div>
+</nav>
+</header>
+
+<section class="page-hero">
+<div class="container">
+<div class="eyebrow">REQUEST A DONATION</div>
+<h1>Food for today.<br><em>Hope for tomorrow.</em></h1>
+<p>Submit a request for an available food donation. The donor can review your request.</p>
+</div>
+</section>
+
+<section class="content-section">
+<div class="container">
+<form class="form-panel" id="requestForm">
+<h2>Food request details</h2>
+<p class="muted-text">Select a listing and explain your requirement.</p>
+<div class="form-group">
+<label for="foodId">Donation ID</label>
+<input id="foodId" type="text" placeholder="Select a listing from Available Food" required>
+</div>
+<div class="form-group">
+<label for="requestQuantity">Required quantity</label>
+<input id="requestQuantity" type="text" placeholder="Example: 5 meal boxes" required maxlength="60">
+</div>
+<div class="form-group">
+<label for="reason">Reason for requesting</label>
+<textarea id="reason" placeholder="Briefly explain your organisation's or community's requirement..." required maxlength="1000"></textarea>
+</div>
+<div class="form-message" role="status" aria-live="polite"></div>
+<button type="submit" class="button button-primary">Submit Food Request →</button>
+<p class="form-note"><a href="available_food.html">← Browse available food</a></p>
+</form>
+</div>
+</section>
+
+<footer class="site-footer"><div class="container footer-bottom"><span>© 2026 FoodShare.</span><a href="dashboard.html">Dashboard</a></div></footer>
+<script src="js/script.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
