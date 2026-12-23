@@ -1,0 +1,211 @@
+
+@media (max-width: 1050px) {
+
+    .container {
+        width: min(100% - 48px, 900px);
+    }
+
+    .nav-links {
+        gap: 17px;
+    }
+
+    .hero-grid {
+        gap: 40px;
+    }
+
+    .hero-image-wrap {
+        height: 420px;
+    }
+
+    .impact-grid {
+        gap: 18px;
+    }
+
+    .impact-stat {
+        padding-left: 20px;
+    }
+
+    .footer-main {
+        gap: 25px;
+    }
+}
+
+@media (max-width: 800px) {
+
+    .site-header {
+        height: 72px;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+    }
+
+    .navbar {
+        position: relative;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        background: var(--green-dark);
+        padding: 20px 25px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-actions {
+        display: none;
+    }
+
+    .hero-section {
+        padding: 58px 0 70px;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .hero-image-wrap {
+        height: 430px;
+    }
+
+    .hero-visual {
+        margin-left: 35px;
+    }
+
+    .impact-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 30px;
+    }
+
+    .impact-intro {
+        grid-column: 1 / -1;
+    }
+
+    .impact-stat:nth-child(2) {
+        border-left: 0;
+        padding-left: 0;
+    }
+
+    .section {
+        padding: 75px 0;
+    }
+
+    .service-grid,
+    .food-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .service-card:last-child,
+    .food-card:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+
+    .container {
+        width: calc(100% - 36px);
+    }
+
+    .hero-copy h1 {
+        font-size: 49px;
+    }
+
+    .hero-buttons {
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    .hero-image-wrap {
+        height: 310px;
+    }
+
+    .hero-visual {
+        margin-left: 12px;
+        padding-right: 0;
+    }
+
+    .floating-card {
+        left: -12px;
+        bottom: 50px;
+        min-width: 190px;
+        padding: 13px 15px;
+    }
+
+    .impact-grid {
+        gap: 24px 12px;
+    }
+
+    .impact-stat {
+        padding-left: 15px;
+    }
+
+    .impact-stat strong {
+        font-size: 34px;
+    }
+
+    .section {
+        padding: 62px 0;
+    }
+
+    .section-heading {
+        display: block;
+        margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 38px;
+    }
+
+    .section-heading > p {
+        margin-top: 16px;
+    }
+
+    .service-grid,
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card:last-child,
+    .food-card:last-child {
+        grid-column: auto;
+    }
+
+    .closing-section {
+        padding: 65px 0;
+    }
+
+    .closing-content h2 {
+        font-size: 37px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px 18px;
+    }
+
+    .footer-brand,
+    .footer-note {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        gap: 8px;
+        flex-direction: column;
+    }
+}
