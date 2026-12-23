@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard | FoodShare</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/inner.css">
+</head>
+<body>
+<header class="site-header">
+<nav class="navbar container">
+<a href="index.html" class="brand"><span class="brand-mark">F</span><span>Food<span class="brand-light">Share</span></span></a>
+<button class="menu-toggle" id="menuToggle">☰</button>
+<div class="nav-links" id="navLinks"><a href="index.html">Home</a><a class="active" href="admin_dashboard.html">Administration</a><a href="available_food.html">Food Listings</a><a href="contact.html">Messages</a></div>
+<div class="nav-actions"><button class="button button-small button-light" onclick="FoodShare.logout()">Logout</button></div>
+</nav>
+</header>
+
+<section class="page-hero">
+<div class="container">
+<div class="eyebrow">FOODSHARE MANAGEMENT</div>
+<h1>Administration<br><em>overview.</em></h1>
+<p>Review the activity recorded in this browser demonstration.</p>
+</div>
+</section>
+
+<section class="content-section">
+<div class="container" id="adminDashboard">
+<div class="dashboard-welcome">
+<div><div class="eyebrow">ADMIN CONTROL PANEL</div><h2 class="content-title">Platform summary</h2></div>
+</div>
+
+<div class="cards-grid">
+<div class="dashboard-stat"><strong id="adminDonationCount">0</strong><span>Total food donations</span></div>
+<div class="dashboard-stat"><strong id="adminRequestCount">0</strong><span>Food requests</span></div>
+<div class="dashboard-stat"><strong id="adminVolunteerCount">0</strong><span>Volunteer applications</span></div>
+</div>
+
+<div style="margin-top:40px">
+<div class="eyebrow">MANAGEMENT AREAS</div>
+<h2 class="content-title">Manage FoodShare</h2>
+<div class="cards-grid">
+<a href="available_food.html" class="info-card"><div class="service-icon">♧</div><h3>Food listings</h3><p>View the food donations currently displayed.</p></a>
+<a href="my_donations.html" class="info-card"><div class="service-icon">▤</div><h3>Donation records</h3><p>Open the donation history page.</p></a>
+<a href="contact.html" class="info-card"><div class="service-icon">✉</div><h3>Contact</h3><p>Open the contact page.</p></a>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="site-footer"><div class="container footer-bottom"><span>© 2026 FoodShare.</span><a href="index.html">Home</a></div></footer>
+<script src="js/script.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
