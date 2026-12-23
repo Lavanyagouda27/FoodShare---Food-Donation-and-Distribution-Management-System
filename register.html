@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Account | FoodShare</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/inner.css">
+</head>
+<body>
+<header class="site-header">
+<nav class="navbar container">
+<a href="index.html" class="brand"><span class="brand-mark">F</span><span>Food<span class="brand-light">Share</span></span></a>
+<button class="menu-toggle" id="menuToggle">☰</button>
+<div class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="available_food.html">Find Food</a><a href="volunteer.html">Volunteer</a><a href="contact.html">Contact</a></div>
+<div class="nav-actions"><a href="login.html" class="login-link">Login</a></div>
+</nav>
+</header>
+
+<section class="page-hero"><div class="container"><div class="eyebrow">JOIN OUR COMMUNITY</div><h1>Make kindness<br><em>part of your day.</em></h1><p>Create your FoodShare account to donate food, request donations or volunteer.</p></div></section>
+
+<section class="content-section">
+<div class="container">
+<form class="form-panel" id="registerForm">
+<h2>Create your account</h2>
+<p class="muted-text">Fill in your details to get started.</p>
+
+<div class="form-group"><label for="name">Full name</label><input id="name" name="name" type="text" placeholder="Enter your full name" required maxlength="80"></div>
+<div class="form-group"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div>
+<div class="form-group"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" placeholder="Enter phone number" required pattern="[0-9+() -]{7,20}"></div>
+<div class="form-group"><label for="role">Register as</label><select id="role" name="role" required><option value="">Choose account type</option><option value="donor">Food Donor</option><option value="recipient">Food Recipient / Organisation</option><option value="volunteer">Volunteer</option></select></div>
+<div class="form-group"><label for="password">Password</label><input id="password" name="password" type="password" placeholder="At least 8 characters" minlength="8" required></div>
+<div class="form-group"><label for="confirmPassword">Confirm password</label><input id="confirmPassword" type="password" placeholder="Re-enter password" minlength="8" required></div>
+<div class="form-message" role="status" aria-live="polite"></div>
+<button type="submit" class="button button-primary">Create Account →</button>
+<p class="form-note">Already registered? <a href="login.html">Login here</a></p>
+</form>
+</div>
+</section>
+
+<footer class="site-footer"><div class="container footer-bottom"><span>© 2026 FoodShare.</span><a href="index.html">Back to home ↑</a></div></footer>
+<script src="js/script.js"></script>
+<script src="js/app.js"></script>
+<script>
+document.getElementById("registerForm").addEventListener("submit", function(event) {
+    const password = document.getElementById("password").value;
+    const confirm = document.getElementById("confirmPassword").value;
+    if (password !== confirm) {
+        event.preventDefault();
+        const output = this.querySelector(".form-message");
+        output.textContent = "Your passwords do not match.";
+        output.classList.add("show");
+    }
+});
+</script>
+</body>
+</html>
